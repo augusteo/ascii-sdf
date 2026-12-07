@@ -1,0 +1,11 @@
+{
+  "name": "ascii-sdf",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "check": "bun skills/ascii-scene/scripts/check.ts src/camel-plow.ts --scene camelPlow --camera camelCamera --box -20,20,0,15,-15,15",
+    "examples": "bun build examples/sphere.ts --outfile examples/sphere.js && bun build examples/camel.ts --outfile examples/camel.js",
+    "bench": "bun tools/bench.ts"
+  }
+}
